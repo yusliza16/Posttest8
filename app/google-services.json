@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "904942336096",
+    "project_id": "halo-57300",
+    "storage_bucket": "halo-57300.firebasestorage.app",
+    "firebase_url": "https://halo-57300-default-rtdb.asia-southeast1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904942336096:android:c225dc1b93415c951beb05",
+        "android_client_info": {
+          "package_name": "com.post8.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl4d_7TrYQH-nTPazcwFqpCipUkJ-Nvvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
